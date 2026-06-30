@@ -1,0 +1,18 @@
+RewriteEngine On
+RewriteBase /
+# Redirect .php URL to clean URL
+RewriteCond %{THE_REQUEST} \s/emoji-vs-emoticon\.php[\s?] [NC]
+RewriteRule ^emoji-vs-emoticon\.php$ /emoji-vs-emoticon/ [R=301,L]
+RewriteRule ^about-us/?$ /about-us.php [L]
+RewriteRule ^contact-us/?$ /contact-us.php [L]
+RewriteRule ^privacy-policy/?$ /privacy-policy.php [L]
+RewriteRule ^disclaimer/?$ /disclaimer.php [L]
+RewriteRule ^emoji-combinations/?$ /emoji-combinations.php [L]
+RewriteRule ^emoji-vs-emoticon/?$ /emoji-vs-emoticon.php [L]
+RewriteCond %{THE_REQUEST} \s/stranger-things-emoji\.php[\s?] [NC]
+RewriteRule ^stranger-things-emoji\.php$ /stranger-things-emoji/ [R=301,L]
+RewriteRule ^stranger-things-emoji/?$ /stranger-things-emoji.php [L]
+RewriteCond %{THE_REQUEST} \s/3d-emoji\.php[\s?] [NC]
+RewriteRule ^3d-emoji\.php$ /3d-emoji/ [R=301,L]
+RewriteRule ^3d-emoji/?$ /3d-emoji.php [L]
+RewriteRule ^blog/?$ /blog.php [L]

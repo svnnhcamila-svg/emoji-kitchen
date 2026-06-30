@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emoji-kitchen.net/sitemap.xml
+User-agent: *
+Disallow: /cdn-cgi/
